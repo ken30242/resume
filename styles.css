@@ -1,0 +1,62 @@
+/* styles.css - โทน ขาว-ดำ (monochrome) */
+:root{
+  --bg: #ffffff;
+  --fg: #0b0b0b;
+  --muted: #6c6c6c;
+  --accent: #222;
+}
+
+*{box-sizing:border-box}
+body{
+  font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color:var(--fg);
+  background:var(--bg);
+  line-height:1.6;
+}
+
+/* spacing top เพื่อให้ไม่ชน navbar fixed-top */
+main.container{padding-top:1rem}
+
+/* PROFILE IMAGE (วงกลม) */
+.profile-pic{
+  width:180px;
+  height:180px;
+  object-fit:cover;
+  border-radius:50%;
+  border:6px solid var(--accent);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+/* section heading */
+.section-heading{
+  font-size:1.25rem;
+  font-weight:700;
+  margin-bottom:.75rem;
+  display:inline-block;
+  border-bottom:3px solid var(--accent);
+  padding-bottom:.35rem;
+}
+
+/* เส้นแบ่ง (hr แบบเรียบ) */
+hr{
+  border:0;
+  border-top:1px solid #dcdcdc;
+  margin:1.5rem 0;
+}
+
+/* ตาราง Rubric ปรับให้ monochrome */
+.table th, .table td{
+  vertical-align:middle;
+}
+
+/* responsive tweaks */
+@media (max-width:768px){
+  .profile-pic{width:140px;height:140px;margin:0 auto 12px auto}
+  header .col-md-9{text-align:center}
+  .section-heading{font-size:1.1rem}
+}
+
+/* พิมพ์ (optional) */
+@media print{
+  nav, footer {display:none}
+}
